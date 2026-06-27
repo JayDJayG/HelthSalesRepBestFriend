@@ -1,0 +1,61 @@
+NEEDLEZ CORE BIOPSY NEEDLE
+INSTRUCTIONS FOR USE (IFU)
+Model: NDZ-20-100
+
+1. DEVICE DESCRIPTION
+
+The NeedleZ Core Biopsy Needle (NDZ-20-100) is a single-use, spring
+loaded core biopsy needle intended for the percutaneous collection of
+tissue samples. The needle cannula and stylet are constructed from
+surgical-grade stainless steel.
+
+2. TECHNICAL SPECIFICATIONS
+
+2.1 Gauge and Diameter
+The NeedleZ is manufactured in a 20G outer diameter, corresponding to
+approximately 0.91 mm.
+
+2.2 Needle Length
+The exposed needle length is 100 mm.
+
+2.3 Material
+The cannula, stylet, and trocar tip are made of surgical-grade
+stainless steel. The handle housing is made of ABS plastic.
+
+2.4 Sample Notch
+The needle features a 17 mm specimen notch for tissue collection.
+
+3. STERILIZATION AND PACKAGING
+
+3.1 Sterilization Method
+Each NeedleZ unit is sterilized using ethylene oxide (EO) gas
+sterilization prior to packaging.
+
+3.2 Shelf Life
+The shelf life of the NeedleZ, in its original unopened packaging, is
+60 months from the date of manufacture.
+
+3.3 Storage Conditions
+Store in a cool, dry place away from direct sunlight, between 5C and
+30C. Do not resterilize.
+
+4. INDICATIONS FOR USE
+
+The NeedleZ is indicated for the percutaneous biopsy of soft tissue,
+including breast, liver, kidney, and other solid organ lesions, when
+clinically indicated.
+
+5. CONTRAINDICATIONS
+
+Do not use in patients with known hypersensitivity to stainless steel
+components. Do not use if the packaging is damaged, the sterile
+barrier is compromised, or the spring-loaded mechanism does not engage
+correctly during pre-use inspection.
+
+6. WARNINGS AND PRECAUTIONS
+
+This document provides technical and handling information only. The
+decision to perform a biopsy, the choice of biopsy site, imaging
+guidance technique, number of core samples obtained, and management of
+any post-procedure complications must be determined by a qualified
+clinician based on the individual patient's condition.

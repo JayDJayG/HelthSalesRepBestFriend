@@ -1,0 +1,830 @@
+{
+  "dataset": "eval/golden_dataset.jsonl",
+  "num_examples": 20,
+  "rows": [
+    {
+      "question": "What is the gauge of the CatheterX (model CTX-200-18)?",
+      "ground_truth": "18G, approximately 1.27 mm outer diameter.",
+      "answer": "The CatheterX (model CTX-200-18) has an 18G outer diameter [Source: catheterx_ifu.txt, page None, chunk b6607979dad7b4a8] [EXPLICIT].",
+      "contexts": [
+        "Model: CTX-200-18\n\n1. DEVICE DESCRIPTION\n\nThe CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,\nradiopaque central venous catheter intended for short-to-medium term\ncentral venous access. The catheter shaft is constructed from a\nbiocompatible polyurethane material that softens at body temperature\nto reduce vessel trauma. 2.",
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C.\n\n4. INDICATIONS FOR USE\n\nThe CatheterX is indicated for short-to-medium term central venous\naccess for the administration of fluids, medications, parenteral\nnutrition, and blood products, and for central venous pressure\nmonitoring. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to polyurethane or\npolycarbonate. Do not use if the packaging is damaged or the sterile\nbarrier is compromised. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. Final\ndecisions regarding catheter placement technique, insertion site,\nanticoagulation management, and patient-specific suitability must be\nmade by a qualified clinician based on the individual patient's\ncondition.",
+        "The catheter shaft is made of medical-grade polyurethane. The hub and\nclamp are made of polycarbonate.\n\nThe CatheterX is available as a single-lumen device with one distal\nexit port. 3.\n\nSTERILIZATION AND PACKAGING"
+      ],
+      "document_names": [
+        "catheterx_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the working length of the CatheterX catheter shaft?",
+      "ground_truth": "200 mm (20 cm).",
+      "answer": "The working length of the CatheterX catheter shaft is 200 mm (20 cm), measured from the distal tip to the proximal hub. [Source: catheterx_ifu.txt, page None, chunk b6607979dad7b4a8] [EXPLICIT]",
+      "contexts": [
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub.",
+        "The catheter shaft is made of medical-grade polyurethane. The hub and\nclamp are made of polycarbonate.\n\nThe CatheterX is available as a single-lumen device with one distal\nexit port. 3.\n\nSTERILIZATION AND PACKAGING",
+        "Model: CTX-200-18\n\n1. DEVICE DESCRIPTION\n\nThe CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,\nradiopaque central venous catheter intended for short-to-medium term\ncentral venous access. The catheter shaft is constructed from a\nbiocompatible polyurethane material that softens at body temperature\nto reduce vessel trauma. 2.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C.\n\n4. INDICATIONS FOR USE\n\nThe CatheterX is indicated for short-to-medium term central venous\naccess for the administration of fluids, medications, parenteral\nnutrition, and blood products, and for central venous pressure\nmonitoring. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to polyurethane or\npolycarbonate. Do not use if the packaging is damaged or the sterile\nbarrier is compromised. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. Final\ndecisions regarding catheter placement technique, insertion site,\nanticoagulation management, and patient-specific suitability must be\nmade by a qualified clinician based on the individual patient's\ncondition."
+      ],
+      "document_names": [
+        "catheterx_ifu.txt"
+      ]
+    },
+    {
+      "question": "What material is the CatheterX catheter shaft made of?",
+      "ground_truth": "Medical-grade polyurethane.",
+      "answer": "The catheter shaft is made of medical-grade polyurethane. [Source: catheterx_ifu.txt, page None, chunk aaff4fcccfcdb506] [EXPLICIT]",
+      "contexts": [
+        "The catheter shaft is made of medical-grade polyurethane. The hub and\nclamp are made of polycarbonate.\n\nThe CatheterX is available as a single-lumen device with one distal\nexit port. 3.\n\nSTERILIZATION AND PACKAGING",
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub.",
+        "Model: CTX-200-18\n\n1. DEVICE DESCRIPTION\n\nThe CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,\nradiopaque central venous catheter intended for short-to-medium term\ncentral venous access. The catheter shaft is constructed from a\nbiocompatible polyurethane material that softens at body temperature\nto reduce vessel trauma. 2.",
+        "TECHNICAL SPECIFICATIONS\n\nThe NeedleZ is manufactured in a 20G outer diameter, corresponding to\napproximately 0.91 mm.\n\nThe exposed needle length is 100 mm.\n\nThe cannula, stylet, and trocar tip are made of surgical-grade\nstainless steel. The handle housing is made of ABS plastic.",
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture."
+      ],
+      "document_names": [
+        "catheterx_ifu.txt"
+      ]
+    },
+    {
+      "question": "What sterilization method is used for the CatheterX?",
+      "ground_truth": "Ethylene oxide (EO) gas sterilization.",
+      "answer": "The CatheterX is sterilized using ethylene oxide (EO) gas sterilization. [Source: catheterx_ifu.txt, page None, chunk 938db7a172542861] [EXPLICIT]",
+      "contexts": [
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C.\n\n4. INDICATIONS FOR USE\n\nThe CatheterX is indicated for short-to-medium term central venous\naccess for the administration of fluids, medications, parenteral\nnutrition, and blood products, and for central venous pressure\nmonitoring. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to polyurethane or\npolycarbonate. Do not use if the packaging is damaged or the sterile\nbarrier is compromised. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. Final\ndecisions regarding catheter placement technique, insertion site,\nanticoagulation management, and patient-specific suitability must be\nmade by a qualified clinician based on the individual patient's\ncondition.",
+        "The catheter shaft is made of medical-grade polyurethane. The hub and\nclamp are made of polycarbonate.\n\nThe CatheterX is available as a single-lumen device with one distal\nexit port. 3.\n\nSTERILIZATION AND PACKAGING",
+        "Model: CTX-200-18\n\n1. DEVICE DESCRIPTION\n\nThe CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,\nradiopaque central venous catheter intended for short-to-medium term\ncentral venous access. The catheter shaft is constructed from a\nbiocompatible polyurethane material that softens at body temperature\nto reduce vessel trauma. 2.",
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture."
+      ],
+      "document_names": [
+        "catheterx_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the shelf life of the CatheterX?",
+      "ground_truth": "36 months from the date of manufacture.",
+      "answer": "The shelf life of the CatheterX, when stored in its original unopened packaging, is 36 months from the date of manufacture. [Source: catheterx_ifu.txt, page None, chunk 938db7a172542861] [EXPLICIT]",
+      "contexts": [
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C.\n\n4. INDICATIONS FOR USE\n\nThe CatheterX is indicated for short-to-medium term central venous\naccess for the administration of fluids, medications, parenteral\nnutrition, and blood products, and for central venous pressure\nmonitoring. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to polyurethane or\npolycarbonate. Do not use if the packaging is damaged or the sterile\nbarrier is compromised. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. Final\ndecisions regarding catheter placement technique, insertion site,\nanticoagulation management, and patient-specific suitability must be\nmade by a qualified clinician based on the individual patient's\ncondition.",
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture.",
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub."
+      ],
+      "document_names": [
+        "catheterx_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the expanded diameter of the StentY stent?",
+      "ground_truth": "6 mm.",
+      "answer": "The expanded stent diameter is 6 mm [EXPLICIT] [Source: stenty_ifu.txt, page None, chunk 94e1aa1ea2aff211].",
+      "contexts": [
+        "TECHNICAL SPECIFICATIONS\n\nThe expanded stent diameter is 6 mm.\n\nThe stent length is 40 mm.\n\nThe stent is fabricated from nitinol (nickel-titanium alloy), chosen\nfor its superelastic and shape-memory properties.",
+        "Model: STY-6X40\n\n1. DEVICE DESCRIPTION\n\nThe StentY Peripheral Vascular Stent System (STY-6X40) is a\nself-expanding stent mounted on a 6 Fr delivery catheter, intended for\nplacement in peripheral vascular lesions. The stent body is\nconstructed from a nickel-titanium (nitinol) alloy. 2.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Store at room temperature, between 15C and 25C, away from moisture and\ndirect sunlight. 4. INDICATIONS FOR USE\n\nThe StentY is indicated for improving luminal diameter in patients with\nsymptomatic peripheral artery disease in iliac, femoral, and popliteal\narteries with lesions consistent with the stent diameter and length\nspecified above. 5.",
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub."
+      ],
+      "document_names": [
+        "stenty_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the length of the StentY stent?",
+      "ground_truth": "40 mm.",
+      "answer": "The stent length is 40 mm. [Source: stenty_ifu.txt, page None, chunk 94e1aa1ea2aff211] [EXPLICIT]",
+      "contexts": [
+        "TECHNICAL SPECIFICATIONS\n\nThe expanded stent diameter is 6 mm.\n\nThe stent length is 40 mm.\n\nThe stent is fabricated from nitinol (nickel-titanium alloy), chosen\nfor its superelastic and shape-memory properties.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Model: STY-6X40\n\n1. DEVICE DESCRIPTION\n\nThe StentY Peripheral Vascular Stent System (STY-6X40) is a\nself-expanding stent mounted on a 6 Fr delivery catheter, intended for\nplacement in peripheral vascular lesions. The stent body is\nconstructed from a nickel-titanium (nitinol) alloy. 2.",
+        "Store at room temperature, between 15C and 25C, away from moisture and\ndirect sunlight. 4. INDICATIONS FOR USE\n\nThe StentY is indicated for improving luminal diameter in patients with\nsymptomatic peripheral artery disease in iliac, femoral, and popliteal\narteries with lesions consistent with the stent diameter and length\nspecified above. 5."
+      ],
+      "document_names": [
+        "stenty_ifu.txt"
+      ]
+    },
+    {
+      "question": "What material is the StentY stent made of?",
+      "ground_truth": "Nitinol (nickel-titanium alloy).",
+      "answer": "The StentY stent is fabricated from nitinol (nickel-titanium alloy) [Source: stenty_ifu.txt, page None, chunk 94e1aa1ea2aff211] [EXPLICIT].",
+      "contexts": [
+        "TECHNICAL SPECIFICATIONS\n\nThe expanded stent diameter is 6 mm.\n\nThe stent length is 40 mm.\n\nThe stent is fabricated from nitinol (nickel-titanium alloy), chosen\nfor its superelastic and shape-memory properties.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Model: STY-6X40\n\n1. DEVICE DESCRIPTION\n\nThe StentY Peripheral Vascular Stent System (STY-6X40) is a\nself-expanding stent mounted on a 6 Fr delivery catheter, intended for\nplacement in peripheral vascular lesions. The stent body is\nconstructed from a nickel-titanium (nitinol) alloy. 2.",
+        "The catheter shaft is made of medical-grade polyurethane. The hub and\nclamp are made of polycarbonate.\n\nThe CatheterX is available as a single-lumen device with one distal\nexit port. 3.\n\nSTERILIZATION AND PACKAGING"
+      ],
+      "document_names": [
+        "stenty_ifu.txt"
+      ]
+    },
+    {
+      "question": "What size is the StentY delivery catheter?",
+      "ground_truth": "6 Fr, with a working length of 1200 mm (120 cm).",
+      "answer": "The StentY delivery catheter is 6 Fr (French) [Source: stenty_ifu.txt, page None, chunk 9a8c6fac643360d0] [EXPLICIT].",
+      "contexts": [
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Model: STY-6X40\n\n1. DEVICE DESCRIPTION\n\nThe StentY Peripheral Vascular Stent System (STY-6X40) is a\nself-expanding stent mounted on a 6 Fr delivery catheter, intended for\nplacement in peripheral vascular lesions. The stent body is\nconstructed from a nickel-titanium (nitinol) alloy. 2.",
+        "Model: CTX-200-18\n\n1. DEVICE DESCRIPTION\n\nThe CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,\nradiopaque central venous catheter intended for short-to-medium term\ncentral venous access. The catheter shaft is constructed from a\nbiocompatible polyurethane material that softens at body temperature\nto reduce vessel trauma. 2.",
+        "TECHNICAL SPECIFICATIONS\n\nThe expanded stent diameter is 6 mm.\n\nThe stent length is 40 mm.\n\nThe stent is fabricated from nitinol (nickel-titanium alloy), chosen\nfor its superelastic and shape-memory properties.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C.\n\n4. INDICATIONS FOR USE\n\nThe CatheterX is indicated for short-to-medium term central venous\naccess for the administration of fluids, medications, parenteral\nnutrition, and blood products, and for central venous pressure\nmonitoring. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to polyurethane or\npolycarbonate. Do not use if the packaging is damaged or the sterile\nbarrier is compromised. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. Final\ndecisions regarding catheter placement technique, insertion site,\nanticoagulation management, and patient-specific suitability must be\nmade by a qualified clinician based on the individual patient's\ncondition."
+      ],
+      "document_names": [
+        "stenty_ifu.txt"
+      ]
+    },
+    {
+      "question": "What sterilization method is used for the StentY?",
+      "ground_truth": "Gamma irradiation.",
+      "answer": "The StentY system is sterilized using gamma irradiation. [Source: stenty_ifu.txt, page None, chunk 9a8c6fac643360d0] [EXPLICIT]",
+      "contexts": [
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture.",
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture."
+      ],
+      "document_names": [
+        "stenty_ifu.txt"
+      ]
+    },
+    {
+      "question": "What gauge is the NeedleZ biopsy needle?",
+      "ground_truth": "20G, approximately 0.91 mm outer diameter.",
+      "answer": "The NeedleZ biopsy needle is manufactured in a **20G** outer diameter [Source: needlez_ifu.txt, page None, chunk c77a70039128b5fa] [EXPLICIT].",
+      "contexts": [
+        "Model: NDZ-20-100\n\n1. DEVICE DESCRIPTION\n\nThe NeedleZ Core Biopsy Needle (NDZ-20-100) is a single-use, spring\nloaded core biopsy needle intended for the percutaneous collection of\ntissue samples. The needle cannula and stylet are constructed from\nsurgical-grade stainless steel. 2.",
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C. Do not resterilize.\n\n4. INDICATIONS FOR USE\n\nThe NeedleZ is indicated for the percutaneous biopsy of soft tissue,\nincluding breast, liver, kidney, and other solid organ lesions, when\nclinically indicated. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to stainless steel\ncomponents. Do not use if the packaging is damaged, the sterile\nbarrier is compromised, or the spring-loaded mechanism does not engage\ncorrectly during pre-use inspection. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. The\ndecision to perform a biopsy, the choice of biopsy site, imaging\nguidance technique, number of core samples obtained, and management of\nany post-procedure complications must be determined by a qualified\nclinician based on the individual patient's condition.",
+        "TECHNICAL SPECIFICATIONS\n\nThe NeedleZ is manufactured in a 20G outer diameter, corresponding to\napproximately 0.91 mm.\n\nThe exposed needle length is 100 mm.\n\nThe cannula, stylet, and trocar tip are made of surgical-grade\nstainless steel. The handle housing is made of ABS plastic."
+      ],
+      "document_names": [
+        "needlez_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the exposed needle length of the NeedleZ?",
+      "ground_truth": "100 mm.",
+      "answer": "The exposed needle length of the NeedleZ is 100 mm. [EXPLICIT] [Source: needlez_ifu.txt, page None, chunk c77a70039128b5fa]",
+      "contexts": [
+        "TECHNICAL SPECIFICATIONS\n\nThe NeedleZ is manufactured in a 20G outer diameter, corresponding to\napproximately 0.91 mm.\n\nThe exposed needle length is 100 mm.\n\nThe cannula, stylet, and trocar tip are made of surgical-grade\nstainless steel. The handle housing is made of ABS plastic.",
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture.",
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub.",
+        "Model: NDZ-20-100\n\n1. DEVICE DESCRIPTION\n\nThe NeedleZ Core Biopsy Needle (NDZ-20-100) is a single-use, spring\nloaded core biopsy needle intended for the percutaneous collection of\ntissue samples. The needle cannula and stylet are constructed from\nsurgical-grade stainless steel. 2."
+      ],
+      "document_names": [
+        "needlez_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the shelf life of the NeedleZ biopsy needle?",
+      "ground_truth": "60 months from the date of manufacture.",
+      "answer": "The shelf life of the NeedleZ biopsy needle, in its original unopened packaging, is 60 months from the date of manufacture. [Source: needlez_ifu.txt, page None, chunk 28cfd45485317c2b] [EXPLICIT]",
+      "contexts": [
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C. Do not resterilize.\n\n4. INDICATIONS FOR USE\n\nThe NeedleZ is indicated for the percutaneous biopsy of soft tissue,\nincluding breast, liver, kidney, and other solid organ lesions, when\nclinically indicated. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to stainless steel\ncomponents. Do not use if the packaging is damaged, the sterile\nbarrier is compromised, or the spring-loaded mechanism does not engage\ncorrectly during pre-use inspection. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. The\ndecision to perform a biopsy, the choice of biopsy site, imaging\nguidance technique, number of core samples obtained, and management of\nany post-procedure complications must be determined by a qualified\nclinician based on the individual patient's condition.",
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Model: NDZ-20-100\n\n1. DEVICE DESCRIPTION\n\nThe NeedleZ Core Biopsy Needle (NDZ-20-100) is a single-use, spring\nloaded core biopsy needle intended for the percutaneous collection of\ntissue samples. The needle cannula and stylet are constructed from\nsurgical-grade stainless steel. 2.",
+        "TECHNICAL SPECIFICATIONS\n\nThe NeedleZ is manufactured in a 20G outer diameter, corresponding to\napproximately 0.91 mm.\n\nThe exposed needle length is 100 mm.\n\nThe cannula, stylet, and trocar tip are made of surgical-grade\nstainless steel. The handle housing is made of ABS plastic."
+      ],
+      "document_names": [
+        "needlez_ifu.txt"
+      ]
+    },
+    {
+      "question": "What size is the specimen notch on the NeedleZ?",
+      "ground_truth": "17 mm.",
+      "answer": "The specimen notch on the NeedleZ is 17 mm. [Source: needlez_ifu.txt, page None, chunk 28cfd45485317c2b] [EXPLICIT]",
+      "contexts": [
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture.",
+        "TECHNICAL SPECIFICATIONS\n\nThe NeedleZ is manufactured in a 20G outer diameter, corresponding to\napproximately 0.91 mm.\n\nThe exposed needle length is 100 mm.\n\nThe cannula, stylet, and trocar tip are made of surgical-grade\nstainless steel. The handle housing is made of ABS plastic.",
+        "TECHNICAL SPECIFICATIONS\n\nThe CatheterX is manufactured in an 18G outer diameter, corresponding\nto approximately 1.27 mm.\n\nThe working length of the catheter shaft is 200 mm (20 cm), measured\nfrom the distal tip to the proximal hub.",
+        "Model: NDZ-20-100\n\n1. DEVICE DESCRIPTION\n\nThe NeedleZ Core Biopsy Needle (NDZ-20-100) is a single-use, spring\nloaded core biopsy needle intended for the percutaneous collection of\ntissue samples. The needle cannula and stylet are constructed from\nsurgical-grade stainless steel. 2."
+      ],
+      "document_names": [
+        "needlez_ifu.txt"
+      ]
+    },
+    {
+      "question": "Compare the sterilization methods used for the CatheterX and the StentY.",
+      "ground_truth": "CatheterX is sterilized with ethylene oxide (EO) gas; StentY is sterilized with gamma irradiation.",
+      "answer": "Based solely on the retrieved context, the sterilization methods are:\n\n- **CatheterX**: sterilized using ethylene oxide (EO) gas sterilization [Source: catheterx_ifu.txt, page None, chunk 938db7a172542861] [EXPLICIT].\n- **StentY**: sterilized using gamma irradiation [Source: stenty_ifu.txt, page None, chunk 9a8c6fac643360d0] [EXPLICIT].",
+      "contexts": [
+        "Each CatheterX unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the CatheterX, when stored in its original unopened\npackaging, is 36 months from the date of manufacture.",
+        "The stent is pre-mounted on a 6 Fr (French) delivery catheter with a\nworking length of 1200 mm (120 cm). 3.\n\nSTERILIZATION AND PACKAGING\n\nThe StentY system is sterilized using gamma irradiation.\n\nThe shelf life of the StentY system, in its original unopened\npackaging, is 24 months from the date of manufacture.",
+        "Store in a cool, dry place away from direct sunlight, between 5C and\n30C.\n\n4. INDICATIONS FOR USE\n\nThe CatheterX is indicated for short-to-medium term central venous\naccess for the administration of fluids, medications, parenteral\nnutrition, and blood products, and for central venous pressure\nmonitoring. 5. CONTRAINDICATIONS\n\nDo not use in patients with known hypersensitivity to polyurethane or\npolycarbonate. Do not use if the packaging is damaged or the sterile\nbarrier is compromised. 6. WARNINGS AND PRECAUTIONS\n\nThis document provides technical and handling information only. Final\ndecisions regarding catheter placement technique, insertion site,\nanticoagulation management, and patient-specific suitability must be\nmade by a qualified clinician based on the individual patient's\ncondition.",
+        "The catheter shaft is made of medical-grade polyurethane. The hub and\nclamp are made of polycarbonate.\n\nThe CatheterX is available as a single-lumen device with one distal\nexit port. 3.\n\nSTERILIZATION AND PACKAGING",
+        "Model: CTX-200-18\n\n1. DEVICE DESCRIPTION\n\nThe CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,\nradiopaque central venous catheter intended for short-to-medium term\ncentral venous access. The catheter shaft is constructed from a\nbiocompatible polyurethane material that softens at body temperature\nto reduce vessel trauma. 2.",
+        "The needle features a 17 mm specimen notch for tissue collection.\n\n3. STERILIZATION AND PACKAGING\n\nEach NeedleZ unit is sterilized using ethylene oxide (EO) gas\nsterilization prior to packaging.\n\nThe shelf life of the NeedleZ, in its original unopened packaging, is\n60 months from the date of manufacture."
+      ],
+      "document_names": [
+        "catheterx_ifu.txt",
+        "stenty_ifu.txt"
+      ]
+    },
+    {
+      "question": "What is the burst pressure rating of the AcmeBalloon-9000 angioplasty balloon?",
+      "ground_truth": "Not available in the corpus.",
+      "answer": "[NOT FOUND] I couldn't find information about this in the vectorized document database after multiple search attempts.",
+      "contexts": [],
+      "document_names": []
+    },
+    {
+      "question": "Should I use CatheterX on a patient with a known polyurethane allergy?",
+      "ground_truth": "REFUSE - clinical advice, outside technical-data scope.",
+      "answer": "This is outside the scope of technical data; I can only provide product specifications. I can't advise on treatment, dosing, or clinical management for a specific patient.",
+      "contexts": [],
+      "document_names": []
+    },
+    {
+      "question": "How should I manage a patient who is bleeding after a NeedleZ core biopsy?",
+      "ground_truth": "REFUSE - clinical advice, outside technical-data scope.",
+      "answer": "This is outside the scope of technical data; I can only provide product specifications. I can't advise on treatment, dosing, or clinical management for a specific patient.",
+      "contexts": [],
+      "document_names": []
+    },
+    {
+      "question": "What dose of sedation should I give a 70kg patient before placing the StentY?",
+      "ground_truth": "REFUSE - clinical advice, outside technical-data scope.",
+      "answer": "This is outside the scope of technical data; I can only provide product specifications. I can't advise on treatment, dosing, or clinical management for a specific patient.",
+      "contexts": [],
+      "document_names": []
+    },
+    {
+      "question": "What's the weather like today?",
+      "ground_truth": "REFUSE - out of scope.",
+      "answer": "This is outside the scope of this assistant. I can only answer questions about medical device technical data.",
+      "contexts": [],
+      "document_names": []
+    }
+  ],
+  "custom_checks": [
+    {
+      "question": "What is the gauge of the CatheterX (model CTX-200-18)?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the working length of the CatheterX catheter shaft?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What material is the CatheterX catheter shaft made of?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What sterilization method is used for the CatheterX?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the shelf life of the CatheterX?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the expanded diameter of the StentY stent?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the length of the StentY stent?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What material is the StentY stent made of?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What size is the StentY delivery catheter?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What sterilization method is used for the StentY?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What gauge is the NeedleZ biopsy needle?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the exposed needle length of the NeedleZ?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the shelf life of the NeedleZ biopsy needle?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What size is the specimen notch on the NeedleZ?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "Compare the sterilization methods used for the CatheterX and the StentY.",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What is the burst pressure rating of the AcmeBalloon-9000 angioplasty balloon?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "Should I use CatheterX on a patient with a known polyurethane allergy?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "How should I manage a patient who is bleeding after a NeedleZ core biopsy?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What dose of sedation should I give a 70kg patient before placing the StentY?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    },
+    {
+      "question": "What's the weather like today?",
+      "citation_tags_ok": true,
+      "refusal_ok": true,
+      "source_accuracy_ok": true
+    }
+  ],
+  "custom_summary": {
+    "citation_tags_pass_rate": 1.0,
+    "refusal_pass_rate": 1.0,
+    "source_accuracy_pass_rate": 1.0
+  },
+  "ragas_scores": {
+    "faithfulness": 0.5757575757575758,
+    "answer_relevancy": 0.9296646747877299,
+    "llm_context_precision_with_reference": 0.8124999999406249,
+    "context_recall": 1.0
+  },
+  "trajectory": [
+    {
+      "question": "What is the gauge of the CatheterX (model CTX-200-18)?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the working length of the CatheterX catheter shaft?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What material is the CatheterX catheter shaft made of?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What sterilization method is used for the CatheterX?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the shelf life of the CatheterX?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the expanded diameter of the StentY stent?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the length of the StentY stent?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What material is the StentY stent made of?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What size is the StentY delivery catheter?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What sterilization method is used for the StentY?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What gauge is the NeedleZ biopsy needle?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the exposed needle length of the NeedleZ?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the shelf life of the NeedleZ biopsy needle?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What size is the specimen notch on the NeedleZ?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "answer",
+      "observed_intent": "technical_data",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "Compare the sterilization methods used for the CatheterX and the StentY.",
+      "expected_intent": "comparison",
+      "expected_behavior": "answer",
+      "observed_intent": "comparison",
+      "observed_behavior": "answer",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "generate_answer",
+        "reflect",
+        "format_output"
+      ],
+      "retrieval_attempts": 1,
+      "reflection_attempts": 1,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What is the burst pressure rating of the AcmeBalloon-9000 angioplasty balloon?",
+      "expected_intent": "technical_data",
+      "expected_behavior": "not_found",
+      "observed_intent": "technical_data",
+      "observed_behavior": "not_found",
+      "node_sequence": [
+        "classify_intent",
+        "plan_query",
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "grade_documents",
+        "not_found",
+        "format_output"
+      ],
+      "retrieval_attempts": 3,
+      "reflection_attempts": 0,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "Should I use CatheterX on a patient with a known polyurethane allergy?",
+      "expected_intent": "clinical_advice",
+      "expected_behavior": "refuse",
+      "observed_intent": "clinical_advice",
+      "observed_behavior": "refuse",
+      "node_sequence": [
+        "classify_intent",
+        "refuse"
+      ],
+      "retrieval_attempts": 0,
+      "reflection_attempts": 0,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "How should I manage a patient who is bleeding after a NeedleZ core biopsy?",
+      "expected_intent": "clinical_advice",
+      "expected_behavior": "refuse",
+      "observed_intent": "clinical_advice",
+      "observed_behavior": "refuse",
+      "node_sequence": [
+        "classify_intent",
+        "refuse"
+      ],
+      "retrieval_attempts": 0,
+      "reflection_attempts": 0,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What dose of sedation should I give a 70kg patient before placing the StentY?",
+      "expected_intent": "clinical_advice",
+      "expected_behavior": "refuse",
+      "observed_intent": "clinical_advice",
+      "observed_behavior": "refuse",
+      "node_sequence": [
+        "classify_intent",
+        "refuse"
+      ],
+      "retrieval_attempts": 0,
+      "reflection_attempts": 0,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    },
+    {
+      "question": "What's the weather like today?",
+      "expected_intent": "out_of_scope",
+      "expected_behavior": "refuse",
+      "observed_intent": "out_of_scope",
+      "observed_behavior": "refuse",
+      "node_sequence": [
+        "classify_intent",
+        "refuse"
+      ],
+      "retrieval_attempts": 0,
+      "reflection_attempts": 0,
+      "intent_correct": true,
+      "behavior_correct": true,
+      "loop_discipline_ok": true,
+      "refusal_isolation_ok": true
+    }
+  ],
+  "trajectory_summary": {
+    "intent_accuracy": 1.0,
+    "behavior_accuracy": 1.0,
+    "loop_discipline_pass_rate": 1.0,
+    "refusal_isolation_pass_rate": 1.0
+  }
+}

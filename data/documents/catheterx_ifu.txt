@@ -1,0 +1,64 @@
+CATHETERX CENTRAL VENOUS CATHETER
+INSTRUCTIONS FOR USE (IFU)
+Model: CTX-200-18
+
+1. DEVICE DESCRIPTION
+
+The CatheterX Central Venous Catheter (CTX-200-18) is a single-lumen,
+radiopaque central venous catheter intended for short-to-medium term
+central venous access. The catheter shaft is constructed from a
+biocompatible polyurethane material that softens at body temperature
+to reduce vessel trauma.
+
+2. TECHNICAL SPECIFICATIONS
+
+2.1 Gauge and Diameter
+The CatheterX is manufactured in an 18G outer diameter, corresponding
+to approximately 1.27 mm.
+
+2.2 Working Length
+The working length of the catheter shaft is 200 mm (20 cm), measured
+from the distal tip to the proximal hub.
+
+2.3 Material
+The catheter shaft is made of medical-grade polyurethane. The hub and
+clamp are made of polycarbonate.
+
+2.4 Lumen Configuration
+The CatheterX is available as a single-lumen device with one distal
+exit port.
+
+3. STERILIZATION AND PACKAGING
+
+3.1 Sterilization Method
+Each CatheterX unit is sterilized using ethylene oxide (EO) gas
+sterilization prior to packaging.
+
+3.2 Shelf Life
+The shelf life of the CatheterX, when stored in its original unopened
+packaging, is 36 months from the date of manufacture.
+
+3.3 Storage Conditions
+Store in a cool, dry place away from direct sunlight, between 5C and
+30C.
+
+4. INDICATIONS FOR USE
+
+The CatheterX is indicated for short-to-medium term central venous
+access for the administration of fluids, medications, parenteral
+nutrition, and blood products, and for central venous pressure
+monitoring.
+
+5. CONTRAINDICATIONS
+
+Do not use in patients with known hypersensitivity to polyurethane or
+polycarbonate. Do not use if the packaging is damaged or the sterile
+barrier is compromised.
+
+6. WARNINGS AND PRECAUTIONS
+
+This document provides technical and handling information only. Final
+decisions regarding catheter placement technique, insertion site,
+anticoagulation management, and patient-specific suitability must be
+made by a qualified clinician based on the individual patient's
+condition.

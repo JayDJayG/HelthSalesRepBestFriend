@@ -149,6 +149,7 @@ activemq-data/
 
 # Environments
 .env
+.env.example
 .envrc
 .venv
 env/
@@ -216,3 +217,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+data/chroma_db/
+!data/chroma_db/.gitkeep
+data/agent_memory.sqlite*
+data/documents/*
